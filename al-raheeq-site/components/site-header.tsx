@@ -1,6 +1,7 @@
+import Image from 'next/image'
+
 const links = [
-  { href: '#stages', label: 'مراحل السيرة' },
-  { href: '#book', label: 'الكتاب' },
+  { href: '#sira', label: 'السيرة والكتاب' },
   { href: '#stories', label: 'القصص والعبر' },
   { href: '#maps', label: 'الخرائط' },
   { href: '#medicine', label: 'الطب النبوي' },
@@ -8,11 +9,17 @@ const links = [
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 border-b border-border/70 bg-background/90 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-[#e6dfcf] bg-[#f7f3ea]">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
-        <a href="#top" className="flex items-baseline gap-2">
-          <span className="font-serif text-2xl font-bold text-primary">الرحيق المختوم</span>
-          <span className="hidden text-xs text-muted-foreground sm:inline">السيرة التفاعلية</span>
+        <a href="#top" className="flex shrink-0 items-center" aria-label="أسوتنا - الصفحة الرئيسية">
+          <Image
+            src="/brand/aswatuna-logo-primary.svg"
+            alt="أسوتنا"
+            width={1000}
+            height={794}
+            className="h-auto w-30"
+            priority
+          />
         </a>
         <nav aria-label="أقسام الموقع" className="-mx-1 overflow-x-auto">
           <ul className="flex items-center gap-1 whitespace-nowrap">

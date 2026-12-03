@@ -24,7 +24,7 @@ export function MedicineMenu() {
             <li key={food.id}>
               <button
                 onClick={() => setSelected(food)}
-                className="group flex w-full flex-col overflow-hidden rounded-2xl border border-border bg-card text-right transition hover:-translate-y-1 hover:shadow-lg focus-visible:ring-2 focus-visible:ring-ring"
+                className="brand-card group flex w-full flex-col overflow-hidden bg-card text-right transition hover:-translate-y-1 hover:shadow-lg focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
@@ -37,10 +37,10 @@ export function MedicineMenu() {
                 </div>
                 <div className="flex items-center justify-between gap-3 p-4">
                   <div>
-                    <h3 className="font-serif text-2xl font-bold text-primary">{food.name}</h3>
+                    <h3 className="font-heading text-2xl font-bold text-primary">{food.name}</h3>
                     <p className="text-sm text-muted-foreground">{food.tagline}</p>
                   </div>
-                  <span className="shrink-0 rounded-full bg-secondary px-3 py-1 text-xs text-primary">التفاصيل</span>
+                  <span className="shrink-0 rounded-full bg-secondary px-3 py-1 font-sans text-sm font-normal text-primary">التفاصيل</span>
                 </div>
               </button>
             </li>
@@ -65,14 +65,14 @@ export function MedicineMenu() {
                   <Image src={selected.image} alt={selected.name} fill sizes="768px" className="object-cover" />
                   <DialogPrimitive.Close
                     aria-label="إغلاق"
-                    className="absolute top-3 left-3 rounded-full bg-card/90 p-2 text-foreground shadow transition hover:bg-card"
+                    className="absolute top-3 left-3 rounded-[6px] bg-card/90 p-2 text-foreground shadow transition hover:bg-card"
                   >
                     <X className="size-5" />
                   </DialogPrimitive.Close>
                 </div>
                 <div className="flex flex-col gap-5 p-6 md:p-8">
                   <div>
-                    <DialogPrimitive.Title className="font-serif text-3xl font-bold text-primary">
+                    <DialogPrimitive.Title className="font-heading text-3xl font-extrabold text-primary">
                       {selected.name}
                     </DialogPrimitive.Title>
                     <DialogPrimitive.Description className="text-muted-foreground">
@@ -80,14 +80,14 @@ export function MedicineMenu() {
                     </DialogPrimitive.Description>
                   </div>
                   <blockquote className="rounded-xl border-r-4 border-accent bg-secondary/60 p-4">
-                    <p className="font-serif text-xl leading-loose">{selected.hadith}</p>
+                    <p className="font-serif text-[19px] leading-loose">{selected.hadith}</p>
                     <cite className="mt-2 block text-sm text-muted-foreground not-italic">{selected.source}</cite>
                   </blockquote>
                   <div>
                     <h4 className="mb-3 font-semibold">المميزات والفوائد</h4>
                     <ul className="grid gap-2 sm:grid-cols-2">
                       {selected.benefits.map((b) => (
-                        <li key={b} className="flex gap-2 rounded-lg bg-background p-3 text-sm leading-relaxed">
+                        <li key={b} className="flex gap-2 rounded-lg bg-background p-3 font-serif text-[19px] leading-relaxed">
                           <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-primary" />
                           {b}
                         </li>
@@ -95,7 +95,7 @@ export function MedicineMenu() {
                     </ul>
                   </div>
                   <div className="rounded-xl bg-primary p-4 text-primary-foreground">
-                    <h4 className="mb-1 font-semibold text-accent">طريقة الاستعمال</h4>
+                    <h4 className="mb-1 font-semibold text-primary">طريقة الاستعمال</h4>
                     <p className="leading-relaxed">{selected.usage}</p>
                   </div>
                 </div>
