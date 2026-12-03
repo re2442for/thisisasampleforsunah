@@ -24,7 +24,7 @@ export function MedicineMenu() {
             <li key={food.id}>
               <button
                 onClick={() => setSelected(food)}
-                className="group flex w-full flex-col overflow-hidden rounded-2xl border border-border bg-card text-right transition hover:-translate-y-1 hover:shadow-lg focus-visible:ring-2 focus-visible:ring-ring"
+                className="brand-card group flex w-full flex-col overflow-hidden bg-card text-right transition hover:-translate-y-1 hover:shadow-lg focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
@@ -65,7 +65,7 @@ export function MedicineMenu() {
                   <Image src={selected.image} alt={selected.name} fill sizes="768px" className="object-cover" />
                   <DialogPrimitive.Close
                     aria-label="إغلاق"
-                    className="absolute top-3 left-3 rounded-full bg-card/90 p-2 text-foreground shadow transition hover:bg-card"
+                    className="absolute top-3 left-3 rounded-[6px] bg-card/90 p-2 text-foreground shadow transition hover:bg-card"
                   >
                     <X className="size-5" />
                   </DialogPrimitive.Close>

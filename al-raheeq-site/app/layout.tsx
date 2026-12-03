@@ -40,11 +40,7 @@ export const metadata: Metadata = {
   generator: 'v0.app',
   applicationName: 'أسوتنا',
   icons: {
-    icon: [
-      { url: '/brand/icon-tile.svg', type: 'image/svg+xml', media: '(prefers-color-scheme: light)' },
-      { url: '/brand/icon-tile-dark.svg', type: 'image/svg+xml', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
-    ],
+    icon: [{ url: '/brand/aswatuna-mark.svg', type: 'image/svg+xml' }],
   },
 }
 

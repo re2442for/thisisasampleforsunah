@@ -75,7 +75,7 @@ export function MapsSection() {
               aria-selected={view === v.id}
               onClick={() => changeView(v.id)}
               className={cn(
-                'flex items-center gap-2 rounded-full border px-4 py-2 text-sm transition',
+                'flex items-center gap-2 rounded-[6px] border px-4 py-2 text-sm transition',
                 view === v.id ? 'border-primary bg-primary text-primary-foreground' : 'border-border bg-card hover:bg-secondary',
               )}
             >
@@ -94,7 +94,7 @@ export function MapsSection() {
         </div>
 
         <div className="grid gap-5 lg:grid-cols-[1fr_340px]">
-          <div className="relative z-0 h-[460px] overflow-hidden rounded-2xl border border-border md:h-[560px]" dir="ltr">
+          <div className="brand-card relative z-0 h-[460px] overflow-hidden md:h-[560px]" dir="ltr">
             <SiraMap
               places={visible}
               selectedId={selectedId}
@@ -106,7 +106,7 @@ export function MapsSection() {
 
           <aside className="flex flex-col gap-4">
             {selected ? (
-              <div className="rounded-2xl border border-accent/50 bg-card p-5">
+              <div className="brand-card bg-card p-5">
                 <span className="font-sans text-sm font-normal" style={{ color: categoryColors[selected.category] }}>
                   {categoryLabels[selected.category]}
                 </span>
@@ -115,7 +115,7 @@ export function MapsSection() {
                 <p className="mt-3 font-serif text-[19px] leading-loose text-foreground/85">{selected.description}</p>
               </div>
             ) : view === 'hijra' ? (
-              <div className="rounded-2xl border border-accent/50 bg-card p-5">
+              <div className="brand-card bg-card p-5">
                 <h3 className="font-heading text-2xl font-bold text-primary">طريق الهجرة</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   مسار تقريبي سلكه النبي ﷺ وأبو بكر بدلالة عبد الله بن أريقط عبر طريق الساحل.
@@ -132,19 +132,19 @@ export function MapsSection() {
                 </ol>
               </div>
             ) : (
-              <div className="rounded-2xl border border-dashed border-border bg-card/60 p-5 text-center text-sm text-muted-foreground">
+              <div className="rounded-[8px] border border-dashed border-border bg-card/60 p-5 text-center text-sm text-muted-foreground">
                 اختر موقعًا من الخريطة أو من القائمة لعرض تفاصيله.
               </div>
             )}
 
-            <ul className="flex max-h-[300px] flex-col gap-1.5 overflow-y-auto rounded-2xl border border-border bg-card p-2">
+            <ul className="brand-card flex max-h-[300px] flex-col gap-1.5 overflow-y-auto bg-card p-2">
               {visible.map((place) => (
                 <li key={place.id}>
                   <button
                     onClick={() => selectPlace(place.id)}
                     aria-current={place.id === selectedId ? 'true' : undefined}
                     className={cn(
-                      'flex w-full items-center gap-3 rounded-lg px-3 py-2 text-right text-sm transition',
+                      'flex w-full items-center gap-3 rounded-[6px] px-3 py-2 text-right text-sm transition',
                       place.id === selectedId ? 'bg-secondary' : 'hover:bg-secondary/60',
                     )}
                   >

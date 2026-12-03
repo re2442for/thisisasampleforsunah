@@ -1,7 +1,8 @@
 'use client'
 
 import { useMemo, useState } from 'react'
-import { BookOpen, Bookmark, BookmarkCheck, Minus, Plus, Search, Sparkle } from 'lucide-react'
+import { BookOpen, Bookmark, BookmarkCheck, Minus, Plus, Search } from 'lucide-react'
+import { EightStar } from '@/components/eight-star'
 import { chapters } from '@/lib/data/chapters'
 import { stages, type SiraEvent } from '@/lib/data/stages'
 import { SectionHeading } from '@/components/section-heading'
@@ -113,7 +114,7 @@ export function SiraBook() {
                             : 'border-border bg-card text-muted-foreground group-hover:border-accent',
                       )}
                     >
-                      {g.isStage ? stageNumber(g.id).toLocaleString('ar-EG') : <Sparkle aria-hidden className="size-4" />}
+                      {g.isStage ? stageNumber(g.id).toLocaleString('ar-EG') : <EightStar className="size-4" />}
                     </span>
                     <span
                       className={cn('text-xs leading-snug font-medium md:text-sm', isActive ? 'text-primary' : 'text-foreground/70')}
@@ -128,7 +129,7 @@ export function SiraBook() {
         </div>
 
         <div id="sira-panel" role="tabpanel" aria-label={group.title} className="flex flex-col gap-6">
-          <div className="grid gap-6 rounded-2xl border border-border bg-card p-6 md:grid-cols-5 md:p-8">
+          <div className="brand-card grid gap-6 bg-card p-6 md:grid-cols-5 md:p-8">
             <div className="flex flex-col gap-3 md:col-span-2">
               <span className="text-sm font-medium text-primary/75">{group.period}</span>
               <h3 className="font-heading text-3xl font-bold text-primary">{group.title}</h3>
@@ -137,14 +138,14 @@ export function SiraBook() {
                 <button
                   disabled={groupIndex === 0}
                   onClick={() => selectGroup(groups[groupIndex - 1].id)}
-                  className="rounded-full border border-border px-4 py-2 text-sm transition hover:bg-secondary disabled:opacity-40"
+                  className="rounded-[6px] border border-border px-4 py-2 text-sm transition hover:bg-secondary disabled:opacity-40"
                 >
                   المرحلة السابقة
                 </button>
                 <button
                   disabled={groupIndex === groups.length - 1}
                   onClick={() => selectGroup(groups[groupIndex + 1].id)}
-                  className="rounded-full bg-primary px-4 py-2 text-sm text-primary-foreground transition hover:bg-primary/90 disabled:opacity-40"
+                  className="rounded-[6px] bg-primary px-4 py-2 text-sm text-primary-foreground transition hover:bg-primary/90 disabled:opacity-40"
                 >
                   المرحلة التالية
                 </button>
@@ -169,7 +170,7 @@ export function SiraBook() {
                           aria-expanded={isOpen}
                           onClick={() => setOpenEvent(isOpen ? -1 : i)}
                           className={cn(
-                            'w-full rounded-xl border p-4 text-right transition',
+                            'w-full rounded-[6px] border p-4 text-right transition',
                             isOpen ? 'border-accent/60 bg-secondary/60' : 'border-transparent hover:bg-secondary/40',
                           )}
                         >
@@ -200,7 +201,7 @@ export function SiraBook() {
           </div>
 
           <div className="grid gap-6 lg:grid-cols-[300px_1fr]">
-            <aside className="flex flex-col gap-4 rounded-2xl border border-border bg-card p-4 lg:sticky lg:top-24 lg:self-start">
+            <aside className="brand-card flex flex-col gap-4 bg-card p-4 lg:sticky lg:top-24 lg:self-start">
               <div>
                 <div className="mb-2 flex items-center justify-between text-sm">
                   <span className="text-muted-foreground">تقدم القراءة</span>
@@ -226,7 +227,7 @@ export function SiraBook() {
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="ابحث في الكتاب..."
-                  className="w-full rounded-lg border border-input bg-background py-2 pr-9 pl-3 text-sm outline-none focus:border-ring focus:ring-2 focus:ring-ring/30"
+                  className="w-full rounded-[6px] border border-input bg-background py-2 pr-9 pl-3 text-sm outline-none focus:border-ring focus:ring-2 focus:ring-ring/30"
                 />
               </label>
 
@@ -256,7 +257,7 @@ export function SiraBook() {
                                   onClick={() => goToChapter(i)}
                                   aria-current={isActive ? 'true' : undefined}
                                   className={cn(
-                                    'flex w-full items-center gap-3 rounded-lg px-3 py-2 text-right text-sm transition',
+                                    'flex w-full items-center gap-3 rounded-[6px] px-3 py-2 text-right text-sm transition',
                                     isActive ? 'bg-primary text-primary-foreground' : 'hover:bg-secondary',
                                   )}
                                 >
@@ -291,7 +292,7 @@ export function SiraBook() {
               </nav>
             </aside>
 
-            <article className="rounded-2xl border border-border bg-card p-6 shadow-sm md:p-10">
+            <article className="brand-card bg-card p-6 shadow-sm md:p-10">
               <div className="mb-6 flex flex-wrap items-center justify-between gap-3 border-b border-border pb-4">
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <BookOpen aria-hidden className="size-4 text-accent" />
@@ -305,7 +306,7 @@ export function SiraBook() {
                   <button
                     onClick={() => setFontStep((s) => Math.max(0, s - 1))}
                     aria-label="تصغير الخط"
-                    className="rounded-md p-2 hover:bg-secondary disabled:opacity-40"
+                    className="rounded-[6px] p-2 hover:bg-secondary disabled:opacity-40"
                     disabled={fontStep === 0}
                   >
                     <Minus className="size-4" />
@@ -314,7 +315,7 @@ export function SiraBook() {
                   <button
                     onClick={() => setFontStep((s) => Math.min(fontSizes.length - 1, s + 1))}
                     aria-label="تكبير الخط"
-                    className="rounded-md p-2 hover:bg-secondary disabled:opacity-40"
+                    className="rounded-[6px] p-2 hover:bg-secondary disabled:opacity-40"
                     disabled={fontStep === fontSizes.length - 1}
                   >
                     <Plus className="size-4" />
@@ -323,7 +324,7 @@ export function SiraBook() {
                     onClick={() => toggleBookmark(chapter.id)}
                     aria-pressed={isBookmarked}
                     className={cn(
-                      'mr-2 flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm transition',
+                      'mr-2 flex items-center gap-1.5 rounded-[6px] border px-3 py-1.5 text-sm transition',
                       isBookmarked ? 'border-accent bg-accent/15 text-foreground' : 'border-border hover:bg-secondary',
                     )}
                   >
@@ -356,14 +357,14 @@ export function SiraBook() {
                 <button
                   onClick={() => goToChapter(chapterIndex - 1)}
                   disabled={chapterIndex === 0}
-                  className="rounded-full border border-border px-5 py-2 text-sm transition hover:bg-secondary disabled:opacity-40"
+                  className="rounded-[6px] border border-border px-5 py-2 text-sm transition hover:bg-secondary disabled:opacity-40"
                 >
                   الفصل السابق
                 </button>
                 <button
                   onClick={() => goToChapter(chapterIndex + 1)}
                   disabled={chapterIndex === chapters.length - 1}
-                  className="rounded-full bg-primary px-5 py-2 text-sm text-primary-foreground transition hover:bg-primary/90 disabled:opacity-40"
+                  className="rounded-[6px] bg-primary px-5 py-2 text-sm text-primary-foreground transition hover:bg-primary/90 disabled:opacity-40"
                 >
                   الفصل التالي
                 </button>

@@ -24,7 +24,7 @@ export function Stories() {
               <li
                 key={story.id}
                 className={cn(
-                  'flex flex-col rounded-2xl border p-6 transition',
+                  'brand-card flex flex-col p-6 transition',
                   showLessons ? 'border-primary bg-primary text-primary-foreground' : 'border-border bg-card',
                 )}
               >
@@ -46,7 +46,7 @@ export function Stories() {
                   onClick={() => setFlipped(showLessons ? null : story.id)}
                   aria-pressed={showLessons}
                   className={cn(
-                    'mt-5 self-start rounded-full px-4 py-2 text-sm font-medium transition',
+                    'mt-5 self-start rounded-[6px] px-4 py-2 text-sm font-medium transition',
                     showLessons
                       ? 'bg-primary-foreground/15 hover:bg-primary-foreground/25'
                       : 'bg-secondary text-primary hover:bg-accent/20',

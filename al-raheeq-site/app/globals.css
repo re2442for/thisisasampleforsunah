@@ -91,7 +91,20 @@
 
 .star-pattern {
   background-image: url('/brand/star-pattern.svg');
-  background-size: 220px 220px;
+  background-repeat: repeat;
+  background-size: 120px 120px;
+}
+@media (max-width: 767px) {
+  .star-pattern {
+    background-size: 90px 90px;
+  }
+}
+@layer components {
+  .brand-card {
+    border-radius: 8px;
+    border: 1px solid #e6dfcf;
+    border-top: 2px solid #b48a3c;
+  }
 }
 @layer base {
   * {
