@@ -1,6 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Amiri, Amiri_Quran, IBM_Plex_Sans_Arabic, Tajawal } from 'next/font/google'
+import { Amiri, Amiri_Quran, Aref_Ruqaa, IBM_Plex_Sans_Arabic, Tajawal } from 'next/font/google'
 import './globals.css'
 
 const amiri = Amiri({
@@ -23,8 +23,14 @@ const plex = IBM_Plex_Sans_Arabic({
 
 const tajawal = Tajawal({
   subsets: ['arabic'],
-  weight: ['500', '700', '800'],
+  weight: ['700', '800'],
   variable: '--font-tajawal',
+})
+
+const arefRuqaa = Aref_Ruqaa({
+  subsets: ['arabic'],
+  weight: ['400', '700'],
+  variable: '--font-aref-ruqaa',
 })
 
 export const metadata: Metadata = {
@@ -55,7 +61,7 @@ export default function RootLayout({
     <html
       lang="ar"
       dir="rtl"
-      className={`${amiri.variable} ${amiriQuran.variable} ${plex.variable} ${tajawal.variable}`}
+      className={`${amiri.variable} ${amiriQuran.variable} ${plex.variable} ${tajawal.variable} ${arefRuqaa.variable} bg-background`}
     >
       <body className="font-sans antialiased">
         {children}

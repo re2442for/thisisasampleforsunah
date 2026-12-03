@@ -28,19 +28,19 @@ export function Stories() {
                   showLessons ? 'border-primary bg-primary text-primary-foreground' : 'border-border bg-card',
                 )}
               >
-                <span className={cn('mb-2 text-xs', showLessons ? 'text-gold-light' : 'text-primary/75')}>{story.stage}</span>
-                <h3 className="mb-3 font-heading text-2xl font-extrabold">{story.title}</h3>
+                <span className={cn('mb-2 font-sans text-sm font-normal', showLessons ? 'text-gold-light' : 'text-primary/75')}>{story.stage}</span>
+                <h3 className="mb-3 font-heading text-2xl font-bold">{story.title}</h3>
                 {showLessons ? (
                   <ul className="flex flex-1 flex-col gap-3">
                     {story.lessons.map((lesson) => (
-                      <li key={lesson} className="flex gap-2 leading-relaxed">
+                      <li key={lesson} className="flex gap-2 font-serif text-[19px] leading-relaxed">
                         <Lightbulb aria-hidden className="mt-1 size-4 shrink-0 text-accent" />
                         {lesson}
                       </li>
                     ))}
                   </ul>
                 ) : (
-                  <p className="flex-1 leading-loose text-foreground/80">{story.story}</p>
+                  <p className="flex-1 font-serif text-[19px] leading-loose text-foreground/80">{story.story}</p>
                 )}
                 <button
                   onClick={() => setFlipped(showLessons ? null : story.id)}

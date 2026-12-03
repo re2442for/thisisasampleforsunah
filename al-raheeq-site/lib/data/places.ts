@@ -17,10 +17,10 @@ export const categoryLabels: Record<PlaceCategory, string> = {
 }
 
 export const categoryColors: Record<PlaceCategory, string> = {
-  makkah: '#1f4d3a',
-  madinah: '#2f6f8f',
-  wells: '#b8862b',
-  battles: '#a63d2f',
+  makkah: '#0f4c3a',
+  madinah: '#5c584f',
+  wells: '#b48a3c',
+  battles: '#1c1b18',
 }
 
 export const places: Place[] = [

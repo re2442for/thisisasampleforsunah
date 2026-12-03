@@ -40,14 +40,14 @@ export default function SiraMap({ places, selectedId, showHijra, focus, onSelect
         <>
           <Polyline
             positions={hijraRoute.map((s) => s.coords)}
-            pathOptions={{ color: '#b8862b', weight: 4, dashArray: '8 8' }}
+            pathOptions={{ color: '#b48a3c', weight: 4, dashArray: '8 8' }}
           />
           {hijraRoute.map((stop) => (
             <CircleMarker
               key={stop.name}
               center={stop.coords}
               radius={4}
-              pathOptions={{ color: '#b8862b', fillColor: '#fdfaf4', fillOpacity: 1, weight: 2 }}
+              pathOptions={{ color: '#b48a3c', fillColor: '#f7f3ea', fillOpacity: 1, weight: 2 }}
             >
               <Tooltip direction="top">{stop.name}</Tooltip>
             </CircleMarker>
@@ -63,7 +63,7 @@ export default function SiraMap({ places, selectedId, showHijra, focus, onSelect
             center={place.coords}
             radius={isSelected ? 11 : 7}
             pathOptions={{
-              color: '#fdfaf4',
+              color: '#f7f3ea',
               weight: 2,
               fillColor: categoryColors[place.category],
               fillOpacity: 0.95,

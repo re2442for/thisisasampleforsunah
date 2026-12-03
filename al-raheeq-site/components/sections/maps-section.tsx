@@ -107,16 +107,16 @@ export function MapsSection() {
           <aside className="flex flex-col gap-4">
             {selected ? (
               <div className="rounded-2xl border border-accent/50 bg-card p-5">
-                <span className="text-xs font-medium" style={{ color: categoryColors[selected.category] }}>
+                <span className="font-sans text-sm font-normal" style={{ color: categoryColors[selected.category] }}>
                   {categoryLabels[selected.category]}
                 </span>
-                <h3 className="mt-1 font-heading text-2xl font-extrabold text-primary">{selected.name}</h3>
+                <h3 className="mt-1 font-heading text-2xl font-bold text-primary">{selected.name}</h3>
                 <p className="text-sm text-primary/75">{selected.subtitle}</p>
-                <p className="mt-3 leading-loose text-foreground/85">{selected.description}</p>
+                <p className="mt-3 font-serif text-[19px] leading-loose text-foreground/85">{selected.description}</p>
               </div>
             ) : view === 'hijra' ? (
               <div className="rounded-2xl border border-accent/50 bg-card p-5">
-                <h3 className="font-heading text-2xl font-extrabold text-primary">طريق الهجرة</h3>
+                <h3 className="font-heading text-2xl font-bold text-primary">طريق الهجرة</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   مسار تقريبي سلكه النبي ﷺ وأبو بكر بدلالة عبد الله بن أريقط عبر طريق الساحل.
                 </p>
@@ -150,14 +150,14 @@ export function MapsSection() {
                   >
                     <MapPin aria-hidden className="size-4 shrink-0" style={{ color: categoryColors[place.category] }} />
                     <span className="flex-1">{place.name}</span>
-                    <span className="text-xs text-muted-foreground">{place.subtitle}</span>
+                    <span className="font-sans text-sm font-normal text-muted-foreground">{place.subtitle}</span>
                   </button>
                 </li>
               ))}
             </ul>
           </aside>
         </div>
-        <p className="mt-4 text-center text-xs text-muted-foreground">
+        <p className="mt-4 text-center font-sans text-sm font-normal text-muted-foreground">
           المواقع تقريبية لأغراض تعليمية، وبعضها اندرس أو تغيرت معالمه مع الزمن.
         </p>
       </div>

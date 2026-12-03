@@ -10,16 +10,7 @@ const stats = [
 export function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden bg-primary">
-      <Image
-        src="/hero-desert.png"
-        alt=""
-        fill
-        priority
-        sizes="100vw"
-        className="-z-20 object-cover opacity-30 mix-blend-luminosity"
-      />
       <div aria-hidden className="star-pattern absolute inset-0 -z-10" />
-      <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-b from-transparent to-background" />
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 px-4 pt-16 pb-16 text-center md:pt-20">
         <Image
           src="/brand/aswatuna-logo-reversed.svg"
@@ -34,7 +25,7 @@ export function Hero() {
         </p>
         <h1 className="font-heading text-4xl leading-tight font-extrabold text-balance text-primary-foreground md:text-6xl">
           السيرة النبوية
-          <span className="block text-gold-light">رحلة تفاعلية</span>
+          <span className="block font-serif font-bold text-gold-light">رحلة تفاعلية</span>
         </h1>
         <p className="max-w-2xl text-lg leading-relaxed text-pretty text-primary-foreground/85">
           تنقّل بين مراحل حياة النبي ﷺ، واقرأ فصول الكتاب في مرحلتها، وتأمل القصص والعبر، واستكشف الأماكن على الخريطة، وتعرّف على الطب النبوي.
@@ -42,13 +33,13 @@ export function Hero() {
         <div className="flex flex-wrap justify-center gap-3">
           <a
             href="#sira"
-            className="rounded-full bg-primary-foreground px-6 py-3 font-medium text-primary transition hover:bg-primary-foreground/90"
+            className="rounded-[6px] bg-accent px-6 py-3 font-sans font-medium text-primary-foreground transition hover:bg-accent/90"
           >
             ابدأ الرحلة
           </a>
           <a
             href="#maps"
-            className="rounded-full border border-primary-foreground/40 px-6 py-3 font-medium text-primary-foreground transition hover:bg-primary-foreground/10"
+            className="rounded-[6px] border border-accent px-6 py-3 font-sans font-medium text-primary-foreground transition hover:bg-accent/15"
           >
             استكشف الخرائط
           </a>

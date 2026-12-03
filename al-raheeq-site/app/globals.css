@@ -9,6 +9,7 @@
   --font-serif: var(--font-amiri), serif;
   --font-heading: var(--font-tajawal), var(--font-plex), system-ui, sans-serif;
   --font-quran: var(--font-amiri-quran), var(--font-amiri), serif;
+  --font-ruqaa: var(--font-aref-ruqaa), var(--font-amiri), serif;
   --color-gold-light: var(--gold-light);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -55,20 +56,20 @@
   color-scheme: light;
   --background: #f7f3ea;
   --foreground: #1c1b18;
-  --card: #fcfaf5;
+  --card: #f7f3ea;
   --card-foreground: #1c1b18;
-  --popover: #fcfaf5;
+  --popover: #f7f3ea;
   --popover-foreground: #1c1b18;
   --primary: #0f4c3a;
   --primary-foreground: #f7f3ea;
-  --secondary: #efe9dc;
+  --secondary: #e6dfcf;
   --secondary-foreground: #1c1b18;
-  --muted: #efe9dc;
+  --muted: #e6dfcf;
   --muted-foreground: #5c584f;
   --accent: #b48a3c;
   --accent-foreground: #1c1b18;
   --gold-light: #d2aa5c;
-  --destructive: #a63d2f;
+  --destructive: #1c1b18;
   --border: #e6dfcf;
   --input: #e6dfcf;
   --ring: #b48a3c;
@@ -78,11 +79,11 @@
   --chart-4: #5c584f;
   --chart-5: #1c1b18;
   --radius: 0.75rem;
-  --sidebar: #fcfaf5;
+  --sidebar: #f7f3ea;
   --sidebar-foreground: #1c1b18;
   --sidebar-primary: #0f4c3a;
   --sidebar-primary-foreground: #f7f3ea;
-  --sidebar-accent: #efe9dc;
+  --sidebar-accent: #e6dfcf;
   --sidebar-accent-foreground: #1c1b18;
   --sidebar-border: #e6dfcf;
   --sidebar-ring: #b48a3c;
@@ -98,6 +99,11 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading);
   }
 }
 

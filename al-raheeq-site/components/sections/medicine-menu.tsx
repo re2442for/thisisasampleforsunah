@@ -37,10 +37,10 @@ export function MedicineMenu() {
                 </div>
                 <div className="flex items-center justify-between gap-3 p-4">
                   <div>
-                    <h3 className="font-heading text-2xl font-extrabold text-primary">{food.name}</h3>
+                    <h3 className="font-heading text-2xl font-bold text-primary">{food.name}</h3>
                     <p className="text-sm text-muted-foreground">{food.tagline}</p>
                   </div>
-                  <span className="shrink-0 rounded-full bg-secondary px-3 py-1 text-xs text-primary">التفاصيل</span>
+                  <span className="shrink-0 rounded-full bg-secondary px-3 py-1 font-sans text-sm font-normal text-primary">التفاصيل</span>
                 </div>
               </button>
             </li>
@@ -80,14 +80,14 @@ export function MedicineMenu() {
                     </DialogPrimitive.Description>
                   </div>
                   <blockquote className="rounded-xl border-r-4 border-accent bg-secondary/60 p-4">
-                    <p className="font-serif text-xl leading-loose">{selected.hadith}</p>
+                    <p className="font-serif text-[19px] leading-loose">{selected.hadith}</p>
                     <cite className="mt-2 block text-sm text-muted-foreground not-italic">{selected.source}</cite>
                   </blockquote>
                   <div>
                     <h4 className="mb-3 font-semibold">المميزات والفوائد</h4>
                     <ul className="grid gap-2 sm:grid-cols-2">
                       {selected.benefits.map((b) => (
-                        <li key={b} className="flex gap-2 rounded-lg bg-background p-3 text-sm leading-relaxed">
+                        <li key={b} className="flex gap-2 rounded-lg bg-background p-3 font-serif text-[19px] leading-relaxed">
                           <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-primary" />
                           {b}
                         </li>

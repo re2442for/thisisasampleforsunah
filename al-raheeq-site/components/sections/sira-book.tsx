@@ -36,7 +36,7 @@ const groups: Group[] = [
   },
 ]
 
-const fontSizes = ['text-base', 'text-lg', 'text-xl', 'text-2xl']
+const fontSizes = ['text-[17px]', 'text-[19px]', 'text-[21px]', 'text-[23px]']
 
 export function SiraBook() {
   const [chapterIndex, setChapterIndex] = useState(() => chapters.findIndex((c) => c.stageId === stages[0].id))
@@ -131,8 +131,8 @@ export function SiraBook() {
           <div className="grid gap-6 rounded-2xl border border-border bg-card p-6 md:grid-cols-5 md:p-8">
             <div className="flex flex-col gap-3 md:col-span-2">
               <span className="text-sm font-medium text-primary/75">{group.period}</span>
-              <h3 className="font-heading text-3xl font-extrabold text-primary">{group.title}</h3>
-              <p className="leading-loose text-foreground/80">{group.intro}</p>
+              <h3 className="font-heading text-3xl font-bold text-primary">{group.title}</h3>
+              <p className="font-serif text-[19px] leading-loose text-foreground/80">{group.intro}</p>
               <div className="mt-auto flex gap-2 pt-4">
                 <button
                   disabled={groupIndex === 0}
@@ -175,9 +175,9 @@ export function SiraBook() {
                         >
                           <div className="flex flex-wrap items-baseline justify-between gap-2">
                             <span className="font-semibold text-foreground">{event.title}</span>
-                            <span className="text-xs text-muted-foreground">{event.date}</span>
+                            <span className="font-sans text-sm font-normal text-muted-foreground">{event.date}</span>
                           </div>
-                          {isOpen && <p className="mt-2 leading-loose text-foreground/80">{event.summary}</p>}
+                          {isOpen && <p className="mt-2 font-serif text-[19px] leading-loose text-foreground/80">{event.summary}</p>}
                         </button>
                       </li>
                     )
@@ -333,7 +333,7 @@ export function SiraBook() {
                 </div>
               </div>
 
-              <h3 className="mb-6 font-heading text-2xl font-extrabold text-primary md:text-3xl">{chapter.title}</h3>
+              <h3 className="mb-6 font-heading text-2xl font-bold text-primary md:text-3xl">{chapter.title}</h3>
               <div className={cn('flex flex-col gap-5 font-serif leading-loose text-foreground/90', fontSizes[fontStep])}>
                 {chapter.paragraphs.map((p) => (
                   <p key={p}>{p}</p>
@@ -344,7 +344,7 @@ export function SiraBook() {
                 <h4 className="mb-3 font-heading font-bold text-foreground">أبرز النقاط</h4>
                 <ul className="flex flex-col gap-2">
                   {chapter.keyPoints.map((point) => (
-                    <li key={point} className="flex gap-2 leading-relaxed text-foreground/85">
+                    <li key={point} className="flex gap-2 font-serif text-[19px] leading-relaxed text-foreground/85">
                       <span aria-hidden className="mt-2.5 size-1.5 shrink-0 rotate-45 bg-accent" />
                       {point}
                     </li>
@@ -368,7 +368,7 @@ export function SiraBook() {
                   الفصل التالي
                 </button>
               </div>
-              <p className="mt-6 text-xs leading-relaxed text-muted-foreground">
+              <p className="mt-6 font-sans text-sm font-normal leading-relaxed text-muted-foreground">
                 هذه ملخصات تعليمية مستندة إلى كتاب «الرحيق المختوم» للشيخ صفي الرحمن المباركفوري رحمه الله، وننصح بالرجوع إلى الكتاب الأصلي للتفصيل.
               </p>
             </article>
