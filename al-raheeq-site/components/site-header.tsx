@@ -10,7 +10,7 @@ const links = [
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-background/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <a href="#top" className="flex shrink-0 items-center" aria-label="أسوتنا - الصفحة الرئيسية">
           <Image
             src="/brand/aswatuna-logo-primary.svg"
