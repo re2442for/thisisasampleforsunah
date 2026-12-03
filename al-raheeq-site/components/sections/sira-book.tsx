@@ -58,7 +58,10 @@ export function SiraBook() {
     const q = query.trim()
     if (!q) return chapters
     return chapters.filter(
-      (c) => c.title.includes(q) || c.part.includes(q) || c.paragraphs.some((p) => p.includes(q)),
+      (c) =>
+        c.title.includes(q) ||
+        c.part.includes(q) ||
+        c.sections.some((s) => s.heading?.includes(q) || s.paragraphs.some((p) => p.includes(q))),
     )
   }, [query])
 
@@ -336,22 +339,31 @@ export function SiraBook() {
 
               <h3 className="mb-6 font-heading text-2xl font-bold text-primary md:text-3xl">{chapter.title}</h3>
               <div className={cn('flex flex-col gap-5 font-serif leading-loose text-foreground/90', fontSizes[fontStep])}>
-                {chapter.paragraphs.map((p) => (
-                  <p key={p}>{p}</p>
+                {chapter.sections.map((section, si) => (
+                  <section key={si} className="flex flex-col gap-5">
+                    {section.heading && (
+                      <h4 className="font-heading text-lg font-bold text-primary md:text-xl">{section.heading}</h4>
+                    )}
+                    {section.paragraphs.map((p, pi) => (
+                      <p key={pi}>{p}</p>
+                    ))}
+                  </section>
                 ))}
               </div>
 
-              <div className="mt-8 rounded-xl border border-accent/40 bg-accent/10 p-5">
-                <h4 className="mb-3 font-heading font-bold text-foreground">أبرز النقاط</h4>
-                <ul className="flex flex-col gap-2">
-                  {chapter.keyPoints.map((point) => (
-                    <li key={point} className="flex gap-2 font-serif text-[19px] leading-relaxed text-foreground/85">
-                      <span aria-hidden className="mt-2.5 size-1.5 shrink-0 rotate-45 bg-accent" />
-                      {point}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              {chapter.keyPoints && chapter.keyPoints.length > 0 && (
+                <div className="mt-8 rounded-xl border border-accent/40 bg-accent/10 p-5">
+                  <h4 className="mb-3 font-heading font-bold text-foreground">أبرز النقاط</h4>
+                  <ul className="flex flex-col gap-2">
+                    {chapter.keyPoints.map((point) => (
+                      <li key={point} className="flex gap-2 font-serif text-[19px] leading-relaxed text-foreground/85">
+                        <span aria-hidden className="mt-2.5 size-1.5 shrink-0 rotate-45 bg-accent" />
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
 
               <div className="mt-8 flex items-center justify-between gap-3">
                 <button

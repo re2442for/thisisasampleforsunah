@@ -1,6 +1,6 @@
 const stats = [
   { value: '6', label: 'مراحل' },
-  { value: '12', label: 'فصلًا' },
+  { value: '48', label: 'فصلًا' },
   { value: '22', label: 'موقعًا على الخريطة' },
   { value: '9', label: 'من الطب النبوي' },
 ]
