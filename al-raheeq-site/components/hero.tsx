@@ -18,7 +18,7 @@ export function Hero() {
         sizes="100vw"
         className="-z-20 object-cover opacity-30 mix-blend-luminosity"
       />
-      <div aria-hidden className="star-pattern absolute inset-0 -z-10 opacity-15" />
+      <div aria-hidden className="star-pattern absolute inset-0 -z-10" />
       <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-b from-transparent to-background" />
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 px-4 pt-16 pb-16 text-center md:pt-20">
         <Image

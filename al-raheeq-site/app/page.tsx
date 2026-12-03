@@ -18,7 +18,7 @@ export default function Page() {
         <MedicineMenu />
       </main>
       <footer className="relative isolate overflow-hidden bg-primary px-4 py-12 text-center text-primary-foreground">
-        <div aria-hidden className="star-pattern absolute inset-0 -z-10 opacity-10" />
+        <div aria-hidden className="star-pattern absolute inset-0 -z-10" />
         <Image
           src="/brand/aswatuna-logo-reversed.svg"
           alt="أسوتنا"
