@@ -1,5 +1,6 @@
 export type Chapter = {
   id: string
+  stageId: string
   part: string
   title: string
   paragraphs: string[]
@@ -9,6 +10,7 @@ export type Chapter = {
 export const chapters: Chapter[] = [
   {
     id: 'arabs',
+    stageId: 'intro',
     part: 'تمهيد',
     title: 'موقع العرب وأقوامها',
     paragraphs: [
@@ -23,6 +25,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'religion',
+    stageId: 'intro',
     part: 'تمهيد',
     title: 'ديانات العرب وأحوال المجتمع الجاهلي',
     paragraphs: [
@@ -37,6 +40,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'lineage',
+    stageId: 'before',
     part: 'قبل النبوة',
     title: 'نسب النبي ﷺ وأسرته',
     paragraphs: [
@@ -51,6 +55,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'forty',
+    stageId: 'before',
     part: 'قبل النبوة',
     title: 'المولد وأربعون عامًا قبل النبوة',
     paragraphs: [
@@ -65,6 +70,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'prophethood',
+    stageId: 'secret',
     part: 'العهد المكي',
     title: 'في ظلال النبوة والرسالة',
     paragraphs: [
@@ -79,6 +85,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'stages-dawah',
+    stageId: 'secret',
     part: 'العهد المكي',
     title: 'مراحل الدعوة: السرية ثم الجهرية',
     paragraphs: [
@@ -93,6 +100,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'hardship',
+    stageId: 'public',
     part: 'العهد المكي',
     title: 'المقاطعة وعام الحزن والطائف',
     paragraphs: [
@@ -107,6 +115,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'hijra',
+    stageId: 'hijra',
     part: 'الهجرة',
     title: 'الهجرة إلى المدينة',
     paragraphs: [
@@ -121,6 +130,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'state',
+    stageId: 'madinah',
     part: 'العهد المدني',
     title: 'بناء المجتمع الجديد',
     paragraphs: [
@@ -131,6 +141,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'battles',
+    stageId: 'madinah',
     part: 'العهد المدني',
     title: 'الغزوات الكبرى',
     paragraphs: [
@@ -145,6 +156,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'farewell',
+    stageId: 'farewell',
     part: 'الختام',
     title: 'حجة الوداع والرفيق الأعلى',
     paragraphs: [
@@ -159,6 +171,7 @@ export const chapters: Chapter[] = [
   },
   {
     id: 'character',
+    stageId: 'closing',
     part: 'الختام',
     title: 'البيت النبوي وصفاته وأخلاقه ﷺ',
     paragraphs: [

@@ -28,8 +28,8 @@ export function Stories() {
                   showLessons ? 'border-primary bg-primary text-primary-foreground' : 'border-border bg-card',
                 )}
               >
-                <span className={cn('mb-2 text-xs', showLessons ? 'text-accent' : 'text-accent')}>{story.stage}</span>
-                <h3 className="mb-3 font-serif text-2xl font-bold">{story.title}</h3>
+                <span className={cn('mb-2 text-xs', showLessons ? 'text-gold-light' : 'text-primary/75')}>{story.stage}</span>
+                <h3 className="mb-3 font-heading text-2xl font-extrabold">{story.title}</h3>
                 {showLessons ? (
                   <ul className="flex flex-1 flex-col gap-3">
                     {story.lessons.map((lesson) => (

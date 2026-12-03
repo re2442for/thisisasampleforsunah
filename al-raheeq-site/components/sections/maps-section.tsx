@@ -110,13 +110,13 @@ export function MapsSection() {
                 <span className="text-xs font-medium" style={{ color: categoryColors[selected.category] }}>
                   {categoryLabels[selected.category]}
                 </span>
-                <h3 className="mt-1 font-serif text-2xl font-bold text-primary">{selected.name}</h3>
-                <p className="text-sm text-accent">{selected.subtitle}</p>
+                <h3 className="mt-1 font-heading text-2xl font-extrabold text-primary">{selected.name}</h3>
+                <p className="text-sm text-primary/75">{selected.subtitle}</p>
                 <p className="mt-3 leading-loose text-foreground/85">{selected.description}</p>
               </div>
             ) : view === 'hijra' ? (
               <div className="rounded-2xl border border-accent/50 bg-card p-5">
-                <h3 className="font-serif text-2xl font-bold text-primary">طريق الهجرة</h3>
+                <h3 className="font-heading text-2xl font-extrabold text-primary">طريق الهجرة</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   مسار تقريبي سلكه النبي ﷺ وأبو بكر بدلالة عبد الله بن أريقط عبر طريق الساحل.
                 </p>
